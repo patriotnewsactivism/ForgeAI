@@ -1,0 +1,6 @@
+{
+  "name": "AutoBuilder",
+  "description": "Autonomous full-stack app builder combining Base44 AI agency, Cursor multi-file composer, and intelligent cloud deployment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
